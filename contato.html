@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">&lt;Gabriel/&gt;</div>
+        <button class="menu-mobile-btn" onclick="alternarMenu()">☰</button>
+        <nav>
+            <ul id="menu-lista">
+                <li><a href="index.html">Sobre Mim</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="contato.html" class="pagina-ativa">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="text-align: center; margin-bottom: 20px;">Fale Comigo</h1>
+        
+        <section class="formulario">
+            <form id="form-contato" onsubmit="enviarMensagem(event)">
+                <label for="nome"><i class="fas fa-user"></i> Nome:</label>
+                <input type="text" id="nome" required placeholder="Seu nome completo">
+
+                <label for="email"><i class="fas fa-at"></i> E-mail:</label>
+                <input type="email" id="email" required placeholder="seu@email.com">
+
+                <label for="msg"><i class="fas fa-comment"></i> Mensagem:</label>
+                <textarea id="msg" rows="4" required placeholder="Como posso ajudar?"></textarea>
+
+                <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Enviar Mensagem</button>
+            </form>
+            
+            <div id="mensagem-sucesso"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="redes-sociais">
+            <a href="mailto:gabrielsarabia@edu.unifil.br"><i class="fas fa-envelope"></i> E-mail</a> |
+            <a href="https://github.com/gabriel-sarabia" target="_blank"><i class="fab fa-github"></i> GitHub</a> |
+            <a href="https://linkedin.com/in/gabriel-fares-sarabia" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+        <p>&copy; 2026 Gabriel. Desenvolvido como Projeto Final.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

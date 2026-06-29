@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos - Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">&lt;Gabriel/&gt;</div>
+        <button class="menu-mobile-btn" onclick="alternarMenu()">☰</button>
+        <nav>
+            <ul id="menu-lista">
+                <li><a href="index.html">Sobre Mim</a></li>
+                <li><a href="projetos.html" class="pagina-ativa">Projetos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="text-align: center; margin-bottom: 20px;">Meus Projetos Recentes</h1>
+        
+        <section class="grid-projetos">
+            <div class="card-projeto">
+                <h3><i class="fas fa-robot"></i> TradeBot_IA</h3>
+                <p>Bot de trading desenvolvido em Python. Utilizei o framework Streamlit para criar a interface e organizar os dados e lógicas de mercado financeiro em tempo real.</p>
+            </div>
+
+            <div class="card-projeto">
+                <h3><i class="fas fa-video"></i> Canal História Automotiva</h3>
+                <p>Projeto de criação de conteúdo em vídeo no YouTube focado na história técnica de carros de alta performance e evolução de modelos automotivos icônicos.</p>
+            </div>
+
+            <div class="card-projeto">
+                <h3><i class="fas fa-code"></i> Galeria JS Interativa</h3>
+                <p>Projeto acadêmico utilizando manipulação do DOM. A galeria permite alternar imagens de veículos dinamicamente ao clicar nos botões, utilizando HTML Semântico e CSS Flexbox.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="redes-sociais">
+            <a href="mailto:gabrielsarabia@edu.unifil.br"><i class="fas fa-envelope"></i> E-mail</a> |
+            <a href="https://github.com/gabriel-sarabia" target="_blank"><i class="fab fa-github"></i> GitHub</a> |
+            <a href="https://linkedin.com/in/gabriel-fares-sarabia" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+        <p>&copy; 2026 Gabriel. Desenvolvido como Projeto Final.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
